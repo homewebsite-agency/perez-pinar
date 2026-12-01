@@ -47,303 +47,256 @@
 }
 </script>
 <meta name="theme-color" content="#0b2a3d">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;500;600&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+/* Idea de esta web: «desde 1984 y nos siguen llamando los mismos clientes».
+   Motivo gráfico: las cinco barras del logo de Pérez Piñar, usadas en grande. */
 :root{
-  /* Colores sacados del logo de Pérez Piñar: marino + barras de turquesa a marino */
-  --bg:#ffffff; --bg2:#f1f5f7; --ink:#0c2635; --ink2:#51646f;
-  --verde:#0b2a3d; --verde2:#123a52; --ocre:#57c0d0; --ocre2:#117f8f;
-  --claro:#ffffff; --linea:#d8e1e6; --r:14px;
+  --marino:#0b2a3d; --marino2:#123a52; --tinta:#0c2635; --gris:#566974;
+  --b1:#57c0d0; --b2:#2a93a6; --b3:#117f8f; --b4:#09405d; --b5:#0b2a3d;
+  --papel:#ffffff; --hueso:#f3f6f7; --raya:#cfd9de;
+  --tit:"Barlow Condensed","Arial Narrow",sans-serif;
+  --txt:Barlow,system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
-img{max-width:100%;display:block}
+body{font-family:var(--txt);background:var(--papel);color:var(--tinta);font-size:18px;line-height:1.55}
+img{display:block;max-width:100%}
 a{color:inherit}
-.w{max-width:1120px;margin:0 auto;padding:0 22px}
-h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:800;text-wrap:balance}
-h2{font-size:clamp(1.7rem,4.4vw,2.6rem);margin-bottom:.5em}
-.ante{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ocre2);margin-bottom:.9rem}
-.sub{color:var(--ink2);max-width:60ch}
-section{padding:72px 0}
-
-/* Botones */
-.btn{display:inline-flex;align-items:center;gap:.55em;padding:.95em 1.5em;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .15s,background .15s;white-space:nowrap}
-.btn:hover{transform:translateY(-2px)}
-.btn-p{background:var(--ocre);color:#062230}
-.btn-p:hover{background:#7fd3df}
-.btn-s{background:transparent;color:var(--claro);box-shadow:inset 0 0 0 2px rgba(251,250,247,.55)}
-.btn-o{background:var(--verde);color:var(--claro)}
-.btn svg{width:1.15em;height:1.15em;flex:none}
+.w{max-width:1180px;margin:0 auto;padding:0 24px}
+.eti{font-family:var(--tit);font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:.95rem;color:var(--b3)}
+h1,h2{font-family:var(--tit);font-weight:300;text-transform:uppercase;line-height:.95;letter-spacing:.005em;text-wrap:balance}
+h1 b,h2 b{font-weight:600}
+h2{font-size:clamp(2.4rem,7vw,4.6rem)}
+.barras{display:flex;gap:5px}
+.barras i{flex:1;background:var(--b1)}
+.barras i:nth-child(2){background:var(--b2)}.barras i:nth-child(3){background:var(--b3)}
+.barras i:nth-child(4){background:var(--b4)}.barras i:nth-child(5){background:var(--b5)}
 
 /* Cabecera */
-.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
-.nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.marca{text-decoration:none;display:flex;align-items:center;gap:.5em;line-height:1}
-.marca .barras{display:flex;gap:2px;height:26px}
-.marca .barras b{width:4px;height:100%}
-.marca .barras b:nth-child(1){background:#57c0d0}.marca .barras b:nth-child(2){background:#2a93a6}
-.marca .barras b:nth-child(3){background:#117f8f}.marca .barras b:nth-child(4){background:#09405d}
-.marca .barras b:nth-child(5){background:#0b2a3d}
-.marca .nombre{font-weight:400;font-size:1.35rem;letter-spacing:.01em;text-transform:uppercase;color:var(--ink)}
-.marca small{display:block;font-size:.56rem;font-weight:700;letter-spacing:.06em;color:var(--ocre2);margin-top:3px;text-transform:none}
-@media(max-width:420px){.marca small{display:none}.marca .nombre{font-size:1.15rem}}
-.nav ul{display:flex;gap:26px;list-style:none;font-weight:500;font-size:.95rem}
-.nav ul a{text-decoration:none;color:var(--ink2)}
-.nav ul a:hover{color:var(--ink)}
-.nav .btn{padding:.6em 1.1em;font-size:.92rem}
-@media(max-width:820px){.nav ul{display:none}}
+.cab{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .barras{width:34px;height:30px;gap:3px}
+.logo strong{font-family:var(--tit);font-weight:300;font-size:1.7rem;letter-spacing:.02em;text-transform:uppercase;line-height:1}
+.logo small{display:block;font-size:.62rem;font-weight:600;color:var(--b3);letter-spacing:.04em;margin-top:2px}
+.tel{font-family:var(--tit);font-weight:600;font-size:1.5rem;text-decoration:none;letter-spacing:.03em;white-space:nowrap;border-bottom:3px solid var(--b1)}
+@media(max-width:480px){.logo small{display:none}.logo strong{font-size:1.4rem}.tel{font-size:1.3rem}}
 
-/* Portada */
-.hero{background:var(--verde);color:var(--claro);padding:0;overflow:hidden}
-.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:64px}
-.hero h1{font-size:clamp(2.2rem,6.4vw,4rem);margin-bottom:.45em}
-.hero h1 em{font-style:normal;color:var(--ocre)}
-.hero p{font-size:1.12rem;color:#c9d8e0;max-width:48ch;margin-bottom:1.6em}
-.hero .ante{color:var(--ocre)}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.nota{display:flex;align-items:center;gap:.6em;margin-top:1.7em;font-size:.95rem;color:#c9d8e0}
-.estrellas{color:var(--ocre);letter-spacing:.12em;font-size:1.05rem}
-.hero figure{position:relative}
-.hero figure img{border-radius:var(--r);aspect-ratio:4/5;max-height:540px;object-fit:cover;width:100%;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
-.hero figcaption{position:absolute;left:-18px;bottom:26px;background:var(--claro);color:var(--ink);padding:.8em 1.1em;border-radius:12px;font-weight:700;font-size:.92rem;box-shadow:0 14px 30px -12px rgba(0,0,0,.4)}
-.hero figcaption span{display:block;font-weight:500;color:var(--ink2);font-size:.82rem}
-@media(max-width:820px){
-  .hero .w{grid-template-columns:1fr;gap:34px;padding-top:44px;padding-bottom:48px}
-  .hero figure img{aspect-ratio:4/3}
-  .hero figcaption{left:12px;bottom:12px}
-  .cta .btn{flex:1 1 100%;justify-content:center}
-}
+/* Portada: tipografía gigante + las barras del logo a tamaño de fachada */
+.portada{padding:26px 0 0}
+.portada .w{display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,4vw,48px);align-items:stretch}
+.portada .barras{width:clamp(46px,9vw,120px);gap:clamp(4px,.9vw,10px)}
+.portada h1{font-size:clamp(3.4rem,13.5vw,7.4rem);margin:.08em 0 .2em}
+.portada h1 b{display:block;color:var(--b3)}
+.portada p{max-width:46ch;font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--gris)}
+.portada p strong{color:var(--tinta);font-weight:600}
+.acc{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 8px}
+.bot{display:inline-flex;align-items:center;gap:.6em;font-family:var(--tit);font-weight:600;font-size:1.25rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:.72em 1.3em;border:2px solid var(--marino);transition:background .15s,color .15s}
+.bot svg{width:1.1em;height:1.1em;flex:none}
+.bot-a{background:var(--marino);color:#fff}
+.bot-a:hover{background:var(--b3);border-color:var(--b3)}
+.bot-b:hover{background:var(--marino);color:#fff}
+.sello{font-size:.95rem;color:var(--gris);margin-top:14px}
+.sello b{color:var(--tinta)}
+.sello span{color:#e2a400;letter-spacing:.1em}
+@media(max-width:560px){.acc .bot{flex:1 1 100%;justify-content:center}}
 
-/* Datos */
-.datos{background:var(--bg2);padding:0;border-bottom:1px solid var(--linea)}
-.datos .w{display:grid;grid-template-columns:repeat(3,1fr)}
-.datos div{padding:26px 10px;text-align:center;border-left:1px solid var(--linea)}
-.datos div:first-child{border-left:0}
-.datos b{display:block;font-size:1.7rem;font-weight:800;letter-spacing:-.02em;line-height:1.1}
-.datos span{font-size:.88rem;color:var(--ink2)}
-@media(max-width:560px){.datos b{font-size:1.3rem}.datos span{font-size:.78rem}}
+/* Tira de obras: se desliza con el dedo */
+.tira{margin-top:44px;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 24px 18px;scrollbar-width:thin}
+.tira figure{flex:0 0 min(78vw,400px);scroll-snap-align:center;position:relative;background:var(--hueso)}
+.tira img{width:100%;height:min(104vw,520px);object-fit:cover}
+.tira figcaption{position:absolute;left:0;bottom:0;background:var(--papel);font-family:var(--tit);font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:.95rem;padding:.4em .9em .3em 0}
+.tira figcaption::before{content:"";display:inline-block;width:22px;height:3px;background:var(--b1);vertical-align:middle;margin-right:.6em}
+.pista{font-size:.85rem;color:var(--gris);padding:0 24px;max-width:1180px;margin:0 auto}
 
-/* Servicios */
-.serv{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
-.serv article{background:var(--claro);border:1px solid var(--linea);border-radius:var(--r);padding:26px 22px}
-.serv svg{width:34px;height:34px;color:var(--ocre2);margin-bottom:16px}
-.serv h3{font-size:1.15rem;margin-bottom:.4em}
-.serv p{font-size:.95rem;color:var(--ink2)}
-@media(max-width:920px){.serv{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.serv{grid-template-columns:1fr}}
-
-/* Trabajos */
-.trab{background:var(--claro);border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
-.galeria{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:36px}
-.galeria figure{position:relative;border-radius:var(--r);overflow:hidden;background:var(--bg2)}
-.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.galeria figure:hover img{transform:scale(1.04)}
-.galeria figcaption{position:absolute;left:10px;bottom:10px;background:rgba(11,42,61,.82);color:var(--claro);font-size:.8rem;font-weight:700;padding:.35em .8em;border-radius:999px}
-.g1{grid-column:span 5;aspect-ratio:4/5}
-.g2{grid-column:span 7;aspect-ratio:7/6.2}
-.g3{grid-column:span 7;aspect-ratio:2/1}
-.g4{grid-column:span 5;aspect-ratio:10/7}
-.g5{grid-column:span 4;aspect-ratio:3/4}
-.g6{grid-column:span 4;aspect-ratio:3/4}
-.g7{grid-column:span 4;aspect-ratio:3/4}
+/* Servicios: lista numerada, cada uno pide su presupuesto */
+.serv{padding:84px 0 70px}
+.serv ol{list-style:none;margin-top:34px;border-top:2px solid var(--tinta)}
+.serv li{display:grid;grid-template-columns:auto 1fr auto;gap:8px 26px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--raya)}
+.serv .n{font-family:var(--tit);font-weight:300;font-size:2.6rem;color:var(--b2);line-height:1;min-width:1.6em}
+.serv h3{font-family:var(--tit);font-weight:600;text-transform:uppercase;font-size:clamp(1.6rem,4.2vw,2.3rem);line-height:1;letter-spacing:.01em}
+.serv p{grid-column:2;color:var(--gris);max-width:52ch;font-size:1.02rem}
+.serv a{grid-row:1;grid-column:3;font-family:var(--tit);font-weight:600;text-transform:uppercase;letter-spacing:.09em;font-size:1.05rem;text-decoration:none;border-bottom:3px solid var(--b1);white-space:nowrap;padding-bottom:1px}
+.serv a:hover{border-color:var(--marino)}
 @media(max-width:720px){
-  .galeria{grid-template-columns:repeat(2,1fr)}
-  .galeria figure{grid-column:span 1;aspect-ratio:1/1}
-  .galeria .g3{grid-column:span 2;aspect-ratio:2/1}
+  .serv li{grid-template-columns:auto 1fr}
+  .serv a{grid-row:auto;grid-column:2;justify-self:start;margin-top:6px}
 }
 
-/* Pasos */
-.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px;counter-reset:p}
-.pasos li{list-style:none;counter-increment:p;border-top:2px solid var(--ink);padding-top:18px}
-.pasos li::before{content:"0" counter(p);font-weight:800;color:var(--ocre2);font-size:.95rem;letter-spacing:.08em}
-.pasos h3{font-size:1.2rem;margin:.35em 0 .35em}
-.pasos p{color:var(--ink2);font-size:.97rem}
-@media(max-width:720px){.pasos{grid-template-columns:1fr;gap:22px}}
+/* La reseña que lo resume todo */
+.cita{background:var(--marino);color:#fff;padding:90px 0;position:relative;overflow:hidden}
+.cita .barras{position:absolute;right:-30px;top:0;bottom:0;width:clamp(120px,26vw,330px);gap:clamp(8px,1.6vw,20px);opacity:.34}
+.cita .w{position:relative}
+.cita .eti{color:var(--b1)}
+.cita blockquote{font-family:var(--tit);font-weight:300;font-size:clamp(2rem,6.2vw,4.3rem);line-height:1.04;text-transform:uppercase;max-width:17ch;margin:18px 0 26px}
+.cita blockquote b{font-weight:600;color:var(--b1)}
+.cita cite{font-style:normal;font-size:1rem;color:#bcd0da}
+.cita cite b{color:#fff}
 
-/* Opiniones */
-.opi{background:var(--verde);color:var(--claro)}
-.opi .ante{color:var(--ocre)}
-.opi .sub{color:#c9d8e0}
-.resenas{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px}
-.resenas blockquote{background:var(--verde2);border-radius:var(--r);padding:26px 24px;font-size:1rem}
-.resenas .estrellas{display:block;margin-bottom:.6em}
-.resenas footer{margin-top:1em;font-weight:700;font-size:.92rem}
-.resenas footer span{font-weight:400;color:#9fb6c2}
-@media(max-width:720px){.resenas{grid-template-columns:1fr}}
+/* Línea de tiempo: tres fechas reales */
+.linea{padding:76px 0}
+.linea ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px;border-top:3px solid var(--tinta)}
+.linea li{padding:20px 22px 0 0;position:relative}
+.linea li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;background:var(--b1);border:3px solid var(--papel);outline:3px solid var(--tinta)}
+.linea .a{font-family:var(--tit);font-weight:600;font-size:clamp(2.6rem,7vw,4.4rem);line-height:1}
+.linea p{color:var(--gris);font-size:1rem;max-width:26ch;margin-top:4px}
+@media(max-width:640px){
+  .linea ol{grid-template-columns:1fr;border-top:0;border-left:3px solid var(--tinta);margin-left:8px}
+  .linea li{padding:0 0 30px 26px}
+  .linea li::before{top:8px;left:-13px}
+}
 
-/* Contacto */
-.cont .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
-.cont ul{list-style:none;margin:26px 0 30px;display:grid;gap:16px}
-.cont li{display:flex;gap:14px;align-items:flex-start}
-.cont li svg{width:22px;height:22px;color:var(--ocre2);flex:none;margin-top:3px}
-.cont li b{display:block;font-size:1.08rem}
-.cont li span{color:var(--ink2);font-size:.95rem}
-.cont li a{text-decoration:none}
-.mapa{border-radius:var(--r);overflow:hidden;border:1px solid var(--linea);min-height:340px}
-.mapa iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
-@media(max-width:820px){.cont .w{grid-template-columns:1fr}.cont .cta .btn{flex:1 1 100%;justify-content:center}}
+/* Más opiniones, sin cajas */
+.voces{background:var(--hueso);padding:70px 0}
+.voces .g{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:30px}
+.voces q{display:block;quotes:none;font-size:1.12rem;line-height:1.45}
+.voces q::before{content:"★★★★★";display:block;color:#e2a400;letter-spacing:.14em;font-size:.95rem;margin-bottom:8px}
+.voces span{display:block;margin-top:10px;font-family:var(--tit);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:.95rem;color:var(--b3)}
+@media(max-width:760px){.voces .g{grid-template-columns:1fr;gap:26px}}
 
-/* Pie */
-footer.pie{background:#071c29;color:#9fb6c2;padding:34px 0;font-size:.9rem}
-footer.pie .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer.pie b{color:var(--claro)}
+/* Contacto: el teléfono es el protagonista */
+.cont{padding:84px 0 60px}
+.cont .num{display:block;font-family:var(--tit);font-weight:600;font-size:clamp(3.4rem,15vw,10rem);line-height:.9;text-decoration:none;letter-spacing:-.01em;margin:14px 0 22px;color:var(--marino)}
+.cont .num:hover{color:var(--b3)}
+.cont .dos{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;margin-top:44px;align-items:start}
+.cont dl{display:grid;gap:18px}
+.cont dt{font-family:var(--tit);font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.9rem;color:var(--b3)}
+.cont dd{font-size:1.08rem}
+.cont dd a{text-decoration:none;border-bottom:2px solid var(--b1)}
+.cont iframe{width:100%;height:320px;border:0;display:block;filter:grayscale(.35)}
+@media(max-width:760px){.cont .dos{grid-template-columns:1fr}}
 
-/* WhatsApp flotante */
-.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
+.pie{background:var(--marino);color:#bcd0da;font-size:.9rem;padding:26px 0}
+.pie .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.pie b{color:#fff;font-weight:600}
+
+.wa{position:fixed;right:16px;bottom:16px;z-index:9;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.5)}
 .wa svg{width:30px;height:30px;color:#fff}
 
-/* Aparición suave: el contenido es visible aunque falle el script */
-.js .ver{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
-.js .ver.ya{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.js .ver{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* Entrada de la portada: las barras se levantan como una obra */
+@keyframes sube{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.portada .barras i{transform-origin:bottom;animation:sube .9s cubic-bezier(.2,.8,.2,1) both}
+.portada .barras i:nth-child(2){animation-delay:.08s}.portada .barras i:nth-child(3){animation-delay:.16s}
+.portada .barras i:nth-child(4){animation-delay:.24s}.portada .barras i:nth-child(5){animation-delay:.32s}
+@media(prefers-reduced-motion:reduce){.portada .barras i{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<header class="nav">
-  <div class="w">
-    <a class="marca" href="#" aria-label="Pérez Piñar"><span class="barras" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></span><span><span class="nombre">PérezPiñar</span><small>Construcción · Rehabilitación · Reforma</small></span></a>
-    <ul>
-      <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#trabajos">Trabajos</a></li>
-      <li><a href="#opiniones">Opiniones</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
-    <a class="btn btn-o" href="tel:+34672770701">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.300 1.800.600 2.800.700a2 2 0 0 1 1.700 2z"/></svg>
-      672 77 07 01
-    </a>
-  </div>
+<header class="w cab">
+  <a class="logo" href="#" aria-label="Pérez Piñar, inicio">
+    <span class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    <span><strong>PérezPiñar</strong><small>Construcción · Rehabilitación · Reforma</small></span>
+  </a>
+  <a class="tel" href="tel:+34672770701">672 77 07 01</a>
 </header>
 
-<section class="hero">
+<main>
+<section class="portada">
   <div class="w">
+    <div class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     <div>
-      <p class="ante">Construcción · Rehabilitación · Reforma</p>
-      <h1>Construyendo en Mallorca <em>desde 1984.</em></h1>
-      <p>Obra nueva, rehabilitación y reformas en Palma y toda la isla. Más de cuarenta años de oficio, trato cercano y acabados que se notan.</p>
-      <div class="cta">
-        <a class="btn btn-p" href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20pedir%20presupuesto%20para%20una%20reforma">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.800 14.200c-.2.700-1.400 1.300-1.900 1.400-.5.100-1.100.100-1.800-.100-.4-.1-1-.300-1.700-.600-2.900-1.300-4.800-4.200-5-4.400-.1-.2-1.200-1.600-1.200-3s.8-2.100 1-2.400c.300-.3.600-.3.800-.3h.600c.2 0 .4 0 .7.500l.9 2.200c.1.200.1.300 0 .500l-.3.500-.4.500c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.400 2.400 1.500.3.100.5.100.7-.1l.9-1.100c.2-.3.400-.2.700-.100l2.100 1c.3.100.5.200.600.300.100.200.100.700-.100 1.200z"/></svg>
+      <p class="eti">Reformas y construcción · Palma de Mallorca</p>
+      <h1>Obras en Mallorca <b>desde 1984.</b></h1>
+      <p>Hay familias a las que les hicimos la casa hace veinte años y <strong>nos siguen llamando para todo.</strong> Reformas, baños, obra nueva y rehabilitación en Palma y toda la isla.</p>
+      <div class="acc">
+        <a class="bot bot-a" href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20pedir%20presupuesto%20para%20una%20obra">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.800 14.200c-.2.700-1.400 1.300-1.900 1.400-.5.100-1.100.1-1.800-.1-.4-.1-1-.3-1.700-.6-2.900-1.300-4.800-4.200-5-4.400-.1-.2-1.200-1.600-1.200-3s.8-2.100 1-2.400c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.500l.9 2.200c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.200 1 2.100 1.400 2.400 1.500.3.1.5.1.7-.1l.9-1.100c.2-.3.4-.2.7-.1l2.100 1c.3.1.5.2.6.3.1.2.1.7-.1 1.200z"/></svg>
           Pedir presupuesto
         </a>
-        <a class="btn btn-s" href="tel:+34672770701">Llamar ahora</a>
+        <a class="bot bot-b" href="tel:+34672770701">Llamar</a>
       </div>
-      <p class="nota"><span class="estrellas" aria-hidden="true">★★★★★</span> <span><b>5,0 en Google</b> · 18 reseñas de clientes</span></p>
-    </div>
-    <figure>
-      <img src="assets/img/bano-banera.webp?v=20261201b" alt="Baño reformado con bañera exenta, mampara de cristal y revestimiento en tonos piedra" width="1037" height="1400" fetchpriority="high">
-      <figcaption>Reforma de baño<span>Trabajo real de Pérez Piñar</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="datos" aria-label="Datos de la empresa">
-  <div class="w">
-    <div><b>5,0 ★</b><span>Valoración en Google</span></div>
-    <div><b>18</b><span>Reseñas de clientes</span></div>
-    <div><b>Desde 1984</b><span>Construyendo en Mallorca</span></div>
-  </div>
-</section>
-
-<section id="servicios">
-  <div class="w">
-    <p class="ante ver">Qué hacemos</p>
-    <h2 class="ver">Reformas y construcción en Palma, de un baño a una casa entera.</h2>
-    <p class="sub ver">Una sola empresa para toda la obra: nos ocupamos de principio a fin y respondemos de cada acabado.</p>
-    <div class="serv">
-      <article class="ver">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
-        <h3>Reformas integrales en Palma</h3>
-        <p>Pisos y casas de arriba abajo: distribución, suelos, instalaciones, carpintería y pintura.</p>
-      </article>
-      <article class="ver">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M6 12V6a2 2 0 0 1 4 0"/><path d="M7 19l-1 2M17 19l1 2"/></svg>
-        <h3>Reforma de baños y cocinas</h3>
-        <p>Cambio de bañera por plato de ducha, alicatados, muebles a medida y grifería. Obras cortas y limpias.</p>
-      </article>
-      <article class="ver">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M6 21V8l6-4 6 4v13"/><path d="M10 12h4M10 16h4"/></svg>
-        <h3>Obra nueva</h3>
-        <p>Construcción de viviendas desde los cimientos, con un único responsable durante toda la obra.</p>
-      </article>
-      <article class="ver">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 9h16M4 15h16M10 3v6M14 9v6M9 15v6"/></svg>
-        <h3>Rehabilitación de fachadas</h3>
-        <p>Fachadas, cubiertas y estructuras. Aislamiento térmico y acústico con sistema SATE y lana de roca.</p>
-      </article>
+      <p class="sello"><span aria-hidden="true">★★★★★</span> <b>5,0 en Google</b> · 18 reseñas</p>
     </div>
   </div>
-</section>
 
-<section id="trabajos" class="trab">
-  <div class="w">
-    <p class="ante ver">Trabajos</p>
-    <h2 class="ver">Reformas hechas en Mallorca, sin fotos de catálogo.</h2>
-    <p class="sub ver">Todas las imágenes son de trabajos realizados por Pérez Piñar en Mallorca.</p>
-    <div class="galeria">
-      <figure class="g1 ver"><img loading="lazy" src="assets/img/bano-lavabo.webp?v=20261201b" alt="Baño con lavabo doble suspendido en madera y espejo de pared a pared"><figcaption>Baño con lavabo doble</figcaption></figure>
-      <figure class="g2 ver"><img loading="lazy" src="assets/img/comedor.webp?v=20261201b" alt="Comedor reformado con suelo de madera clara y paredes blancas"><figcaption>Reforma integral de piso</figcaption></figure>
-      <figure class="g3 ver"><img loading="lazy" src="assets/img/salon.webp?v=20261201b" alt="Salón reformado con suelo laminado, sofá y zona de comedor"><figcaption>Salón terminado</figcaption></figure>
-      <figure class="g4 ver"><img loading="lazy" src="assets/img/obra.webp?v=20261201b" alt="Piso en plena obra, con el suelo levantado y sacos de material"><figcaption>Así empieza una reforma</figcaption></figure>
-      <figure class="g5 ver"><img loading="lazy" src="assets/img/ducha.webp?v=20261201b" alt="Plato de ducha con mampara de cristal en esquina"><figcaption>Bañera por plato de ducha</figcaption></figure>
-      <figure class="g6 ver"><img loading="lazy" src="assets/img/bano-banera.webp?v=20261201b" alt="Baño reformado con bañera exenta"><figcaption>Baño completo</figcaption></figure>
-      <figure class="g7 ver"><img loading="lazy" src="assets/img/piscina.webp?v=20261201b" alt="Piscina iluminada de noche en un complejo de apartamentos"><figcaption>Piscina y zonas comunes</figcaption></figure>
-    </div>
+  <div class="tira" id="trabajos" tabindex="0" aria-label="Fotos de obras de Pérez Piñar">
+    <figure><img src="assets/img/bano-banera.webp?v=20261201c" alt="Baño reformado con bañera exenta y mampara de cristal" width="1037" height="1400" fetchpriority="high"><figcaption>Reforma de baño</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/salon.webp?v=20261201c" alt="Salón de un piso reformado con suelo de madera clara"><figcaption>Reforma integral</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/bano-lavabo.webp?v=20261201c" alt="Baño con lavabo doble suspendido y espejo de pared a pared"><figcaption>Baño a medida</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/obra.webp?v=20261201c" alt="Piso en plena obra con el suelo levantado y sacos de material"><figcaption>Obra en marcha</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/comedor.webp?v=20261201c" alt="Comedor reformado con paredes blancas y suelo de madera"><figcaption>Piso terminado</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/ducha.webp?v=20261201c" alt="Plato de ducha con mampara de cristal en esquina"><figcaption>Bañera por ducha</figcaption></figure>
+    <figure><img loading="lazy" src="assets/img/piscina.webp?v=20261201c" alt="Piscina iluminada de noche en un complejo de apartamentos"><figcaption>Piscina</figcaption></figure>
   </div>
+  <p class="pista">Desliza para ver más obras. Todas son nuestras.</p>
 </section>
 
-<section>
+<section class="serv" id="servicios">
   <div class="w">
-    <p class="ante ver">Cómo trabajamos</p>
-    <h2 class="ver">Tres pasos y sin sorpresas.</h2>
-    <ol class="pasos">
-      <li class="ver"><h3>Vemos la obra contigo</h3><p>Nos cuentas qué necesitas, visitamos la vivienda y tomamos medidas.</p></li>
-      <li class="ver"><h3>Presupuesto claro</h3><p>Recibes un presupuesto detallado por partidas, con materiales y plazos.</p></li>
-      <li class="ver"><h3>Obra y entrega</h3><p>Hacemos la obra con nuestro equipo y te la entregamos limpia y terminada.</p></li>
+    <p class="eti">Qué obra tienes</p>
+    <h2>Reformas y construcción <b>en Palma</b></h2>
+    <ol>
+      <li><span class="n">01</span><h3>Reformas integrales</h3>
+        <a href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20presupuesto%20para%20una%20reforma%20integral">Pedir presupuesto →</a>
+        <p>Pisos y casas de arriba abajo: distribución, suelos, instalaciones, carpintería y pintura.</p></li>
+      <li><span class="n">02</span><h3>Reforma de baños y cocinas</h3>
+        <a href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20presupuesto%20para%20reformar%20un%20ba%C3%B1o%20o%20una%20cocina">Pedir presupuesto →</a>
+        <p>Cambiar la bañera por un plato de ducha puede estar hecho en dos días. Alicatados, muebles a medida y grifería.</p></li>
+      <li><span class="n">03</span><h3>Obra nueva</h3>
+        <a href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20presupuesto%20para%20una%20obra%20nueva">Pedir presupuesto →</a>
+        <p>Construcción de viviendas desde los cimientos, con un único responsable de principio a fin.</p></li>
+      <li><span class="n">04</span><h3>Rehabilitación de fachadas</h3>
+        <a href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20presupuesto%20para%20rehabilitar%20una%20fachada%20o%20aislar%20una%20vivienda">Pedir presupuesto →</a>
+        <p>Fachadas, cubiertas y estructuras. Aislamiento térmico y acústico con sistema SATE y lana de roca.</p></li>
     </ol>
   </div>
 </section>
 
-<section id="opiniones" class="opi">
+<section class="cita" id="opiniones">
+  <div class="barras" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   <div class="w">
-    <p class="ante ver">Opiniones</p>
-    <h2 class="ver">5,0 sobre 5 en Google.</h2>
-    <p class="sub ver">Lo que cuentan los clientes después de la obra.</p>
-    <div class="resenas">
-      <blockquote class="ver"><span class="estrellas" aria-label="5 estrellas">★★★★★</span>«Contratamos sus servicios para la reforma de nuestro piso, fue una reforma integral y el resultado inmejorable.»<footer>María <span>· reseña en Google</span></footer></blockquote>
-      <blockquote class="ver"><span class="estrellas" aria-label="5 estrellas">★★★★★</span>«En 2005 nos construyeron nuestra casa y desde entonces siempre les hemos llamado a ellos. Son serios, profesionales y cumplen.»<footer>Maria Ignacio B. <span>· reseña en Google</span></footer></blockquote>
-      <blockquote class="ver"><span class="estrellas" aria-label="5 estrellas">★★★★★</span>«Necesitábamos cambiar la bañera por plato de ducha en casa de mis padres. En dos días estaba la obra hecha.»<footer>María del Mar S. <span>· reseña en Google</span></footer></blockquote>
-      <blockquote class="ver"><span class="estrellas" aria-label="5 estrellas">★★★★★</span>«Una gran empresa con trato cercano y acabados excelentes.»<footer>Marc N. <span>· reseña en Google</span></footer></blockquote>
+    <p class="eti">Lo que dice una clienta</p>
+    <blockquote>«En 2005 nos construyeron nuestra casa y desde entonces <b>siempre les hemos llamado a ellos.</b>»</blockquote>
+    <cite><b>Maria Ignacio B.</b> · reseña en Google · «Son serios, profesionales y cumplen.»</cite>
+  </div>
+</section>
+
+<section class="linea">
+  <div class="w">
+    <p class="eti">Cuatro décadas de oficio</p>
+    <h2>Seguimos <b>aquí</b></h2>
+    <ol>
+      <li><span class="a">1984</span><p>Empezamos a construir en Mallorca.</p></li>
+      <li><span class="a">2005</span><p>Hacemos la casa de una familia que, veinte años después, nos sigue llamando.</p></li>
+      <li><span class="a">Hoy</span><p>5,0 sobre 5 en Google, con 18 reseñas de clientes.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="voces">
+  <div class="w">
+    <p class="eti">Más opiniones en Google</p>
+    <div class="g">
+      <div><q>Fue una reforma integral y el resultado inmejorable.</q><span>María</span></div>
+      <div><q>Necesitábamos cambiar la bañera por plato de ducha en casa de mis padres. En dos días estaba la obra hecha.</q><span>María del Mar S.</span></div>
+      <div><q>Una gran empresa con trato cercano y acabados excelentes.</q><span>Marc N.</span></div>
     </div>
   </div>
 </section>
 
-<section id="contacto" class="cont">
+<section class="cont" id="contacto">
   <div class="w">
-    <div>
-      <p class="ante ver">Contacto</p>
-      <h2 class="ver">Pide presupuesto para tu reforma en Mallorca.</h2>
-      <p class="sub ver">Llámanos o escríbenos por WhatsApp con un par de fotos y te decimos cómo lo haríamos.</p>
-      <ul>
-        <li class="ver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.900v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3.100 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></svg><div><b><a href="tel:+34672770701">672 77 07 01</a></b><span>Teléfono y WhatsApp</span></div></li>
-        <li class="ver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.200 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/></svg><div><b>Carrer del Bolero, 10</b><span>07010 Palma, Illes Balears</span></div></li>
-        <li class="ver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r=".8" fill="currentColor"/></svg><div><b><a href="https://www.instagram.com/perezpinar.slu/" target="_blank" rel="noopener">@perezpinar.slu</a></b><span>Nuestras obras en Instagram</span></div></li>
-        <li class="ver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><div><b>Palma y toda Mallorca</b><span>Nos desplazamos a tu obra</span></div></li>
-      </ul>
-      <div class="cta ver">
-        <a class="btn btn-p" href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20pedir%20presupuesto%20para%20una%20reforma">Escribir por WhatsApp</a>
-        <a class="btn btn-o" href="tel:+34672770701">Llamar</a>
-      </div>
+    <p class="eti">Pide presupuesto para tu reforma en Mallorca</p>
+    <a class="num" href="tel:+34672770701">672 77 07 01</a>
+    <div class="acc">
+      <a class="bot bot-a" href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20pedir%20presupuesto%20para%20una%20obra">Escribir por WhatsApp</a>
+      <a class="bot bot-b" href="tel:+34672770701">Llamar ahora</a>
     </div>
-    <div class="mapa ver">
+    <div class="dos">
+      <dl>
+        <div><dt>Dónde estamos</dt><dd>Carrer del Bolero, 10 · 07010 Palma</dd></div>
+        <div><dt>Dónde trabajamos</dt><dd>Palma y toda Mallorca</dd></div>
+        <div><dt>Nuestras obras</dt><dd><a href="https://www.instagram.com/perezpinar.slu/" target="_blank" rel="noopener">@perezpinar.slu en Instagram</a></dd></div>
+      </dl>
       <iframe title="Mapa de Pérez Piñar en Palma" loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=Carrer%20del%20Bolero%2C%2010%2C%2007010%20Palma&output=embed&hl=es"></iframe>
     </div>
   </div>
 </section>
+</main>
 
 <footer class="pie">
   <div class="w">
@@ -352,27 +305,8 @@ footer.pie b{color:var(--claro)}
   </div>
 </footer>
 
-<a class="wa" href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20pedir%20presupuesto%20para%20una%20reforma" aria-label="Escribir por WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.800 14.200c-.2.700-1.400 1.300-1.900 1.400-.5.100-1.100.1-1.800-.1-.4-.1-1-.3-1.700-.6-2.900-1.300-4.800-4.200-5-4.400-.1-.2-1.200-1.600-1.200-3s.8-2.100 1-2.400c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.5l.9 2.200c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.200 1 2.100 1.400 2.400 1.500.3.1.5.1.7-.1l.9-1.100c.2-.3.4-.2.7-.1l2.100 1c.3.1.5.2.6.3.1.2.1.7-.1 1.200z"/></svg>
+<a class="wa" href="https://wa.me/34672770701?text=Hola%2C%20quer%C3%ADa%20pedir%20presupuesto%20para%20una%20obra" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.800 14.200c-.2.700-1.400 1.300-1.900 1.400-.5.100-1.100.1-1.800-.1-.4-.1-1-.3-1.700-.6-2.900-1.300-4.800-4.200-5-4.400-.1-.2-1.200-1.600-1.200-3s.8-2.100 1-2.400c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .7.500l.9 2.200c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.200 1 2.100 1.400 2.400 1.500.3.1.5.1.7-.1l.9-1.100c.2-.3.4-.2.7-.1l2.100 1c.3.1.5.2.6.3.1.2.1.7-.1 1.200z"/></svg>
 </a>
-
-<script>
-(function(){
-  "use strict";
-  try{
-    document.documentElement.classList.add("js");
-    var els=[].slice.call(document.querySelectorAll(".ver"));
-    var mostrar=function(e){e.classList.add("ya");};
-    if(!("IntersectionObserver" in window)){els.forEach(mostrar);return;}
-    var io=new IntersectionObserver(function(en){
-      en.forEach(function(x){if(x.isIntersecting){mostrar(x.target);io.unobserve(x.target);}});
-    },{threshold:0.05});
-    els.forEach(function(e){io.observe(e);});
-    setTimeout(function(){els.forEach(mostrar);},6000);
-  }catch(err){
-    document.documentElement.classList.remove("js");
-  }
-})();
-</script>
 </body>
 </html>
