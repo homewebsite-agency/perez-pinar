@@ -1,0 +1,21 @@
+# Al publicar en el dominio del cliente, cambiar DOMINIO-DEL-CLIENTE.
+User-agent: *
+Allow: /
+
+# Asistentes y buscadores de IA: bienvenidos
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://DOMINIO-DEL-CLIENTE/sitemap.xml
